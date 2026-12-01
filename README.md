@@ -20,3 +20,5 @@ All in one repo: [ai-lab](https://github.com/lakshanindika27-bot/ai-lab)
 Python, scikit-learn, PyTorch, stable-baselines3, OpenCV, FastAPI, Pydantic, pytest, Docker, GitHub Actions, Ollama, ChromaDB
 
 <!-- Add your contact line here if you want one (LinkedIn or email). -->
+
+**Demo video (3 min):** [Watch on YouTube](PASTE_YOUTUBE_LINK_HERE)
