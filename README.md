@@ -1,31 +1,22 @@
-## Hi, I'm Indika Lakshan 👋 | AI Engineer
+# Hi, I'm Lakshan Indika
 
-**AI Engineer | AI Agents & Chatbots | LLM, RAG, MLOps | Python**
-> Helping Businesses Automate with AI
+**AI / ML Engineer** working on LLM applications, MLOps and ML systems. Based in Sri Lanka.
 
-### 🚀 What I Build
-- 🤖 AI Agents & Chatbots - Customer support, 24/7 sales
-- 🧠 RAG Systems - Chat with your docs, 100% local & private
-- ⚙️ MLOps & Deployment - Prototype to production
+I build small projects and measure them. Every project README reports its numbers and lists its limitations.
 
-### 🛠️ Tech Stack
-`Python` `LLM` `RAG` `Ollama` `ChromaDB` `LangChain` `Docker` `FastAPI`
+## Projects
 
-### 🔥 Featured - Local RAG Pipeline
-**[ai-lab](https://github.com/lakshanindika27-bot/ai-lab)** - Complete measured RAG
-- Runs 100% locally - No API costs, privacy first
-- Ollama llama3.2:3b + nomic-embed-text + ChromaDB
-- Includes evals, cost tracking, Docker
-- Run: `docker-compose up`
+All in one repo: [ai-lab](https://github.com/lakshanindika27-bot/ai-lab)
 
-### 📫 Let's Connect
-- Available for freelance AI projects
-- Building AI solutions that actually ship
+| Project | What it is | Key result |
+|---|---|---|
+| [Local RAG pipeline](https://github.com/lakshanindika27-bot/ai-lab) | RAG with Ollama + ChromaDB: structured answers, grounded abstention, caching, FastAPI serving, Docker, CI | On the tuning set (10 documents): 9/10 easy and 3/4 hard questions answered, 11/11 unanswerable questions correctly refused. Not a held-out result. |
+| [Text classifier API](https://github.com/lakshanindika27-bot/ai-lab/tree/main/text-classifier) | TF-IDF + logistic regression on 4 newsgroup topics, FastAPI, Docker, pytest. Optional explanations from Claude or a local Ollama model, grounded in the classifier's top terms | Accuracy 0.89 (macro F1 0.89) on 1,492 test documents |
+| [Lane detection](https://github.com/lakshanindika27-bot/ai-lab/tree/main/self-driving) | OpenCV pipeline with temporal smoothing and short-term lane memory | Both lanes shown in 98% of frames of a 1,949-frame dashcam clip; line jitter cut from 18 px to 3 px per frame |
+| [RL highway driving](https://github.com/lakshanindika27-bot/ai-lab/tree/main/rl-driving) | DQN agent on highway-env, CPU only, compared with a random-action baseline | Crash rate 96% to 70% after 30k steps (single seed; it still crashes in most episodes) |
 
-⭐ Check my pinned repos below!
-### 🔧 Featured - MLOps Lab
-[mlops-lab](https://github.com/lakshanindika27-bot/mlops-lab) - End-to-end MLOps pipeline
+## Tools
 
-- Train → MLflow registry → FastAPI → Docker → Kubernetes
-- CI with 17 pytest tests, Terraform (Docker + Kubernetes providers)
-- Prometheus + Grafana monitoring, Evidently drift detection
+Python, scikit-learn, PyTorch, stable-baselines3, OpenCV, FastAPI, Pydantic, pytest, Docker, GitHub Actions, Ollama, ChromaDB
+
+<!-- Add your contact line here if you want one (LinkedIn or email). -->
